@@ -1,0 +1,12 @@
+a=6
+b=8
+print(a<b)
+c=56
+d=77
+print(c!=d)
+e=33
+f=33
+print(e==f)
+g=22
+h=11
+print(g>h)

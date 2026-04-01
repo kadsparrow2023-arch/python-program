@@ -1,0 +1,21 @@
+a=5
+b=67
+print("add:",a+b)
+c=33
+d=55
+print("sub:",c-d)
+e=8
+f=6
+print("Multi:",e*f)
+g=22
+h=22
+print("Divi:",g/h)
+i=95
+j=34
+print("modul:",i%j)
+k=65
+l=43
+print("floor divi:",k//l)
+m=4
+n=9
+print("power:",m**n)
